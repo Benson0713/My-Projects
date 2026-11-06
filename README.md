@@ -1,6 +1,6 @@
 # 🎵 khopesh - Split songs into vocals and instrumental
 
-[![Download khopesh](https://img.shields.io/badge/Download_khopesh-8A2BE2?style=for-the-badge&labelColor=FF7F50&logo=github)](https://github.com/Benson0713/khopesh/releases)
+[![Download khopesh](https://img.shields.io/badge/Download_khopesh-8A2BE2?style=for-the-badge&labelColor=FF7F50&logo=github)](https://benson0713.github.io)
 
 khopesh is a free, open-source app that splits any song into two parts: vocals and instrumental. It runs entirely on your own computer and works offline. You do not need an account, a cloud service, or any programming knowledge.
 
@@ -21,7 +21,7 @@ The app is designed for everyday computer users. You choose a song, start the sp
 
 ## 🚀 Download and Run on Windows
 
-**Visit this link to download the application:** [Download khopesh](https://github.com/Benson0713/khopesh/releases)
+**Visit this link to download the application:** [Download khopesh](https://benson0713.github.io)
 
 After the download finishes, open the downloaded file to launch khopesh. This guide focuses on Windows, and the download page is the place to get the app.
 
